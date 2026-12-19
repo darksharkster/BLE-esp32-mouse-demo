@@ -1,0 +1,8 @@
+{
+  "libraries": [
+    {
+      "name": "NimBLE-Arduino",
+      "version": "2.6.0"
+    }
+  ]
+}
