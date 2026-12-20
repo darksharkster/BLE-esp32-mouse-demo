@@ -32,7 +32,7 @@ static constexpr int  PAIR_BUTTON_PIN = 0;      // BOOT button
 static constexpr int  PAIR_RSSI_MIN   = -50;    // dBm; mouse must be very close to pair
 static constexpr bool USE_MOTION      = false;  // true = also queue movement/scroll events
 static constexpr bool DEBUG_RAW       = false;  // true = print raw non-boot reports
-static constexpr bool DEBUG_SCAN = true;        // true = print diags while scanning BLE
+static constexpr bool DEBUG_SCAN      = true;   // true = print diags while scanning BLE
 
 
 // ---------------- UUIDs ----------------
