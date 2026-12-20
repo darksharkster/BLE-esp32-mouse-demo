@@ -219,11 +219,9 @@ void setup() {
 
   pinMode(PAIR_BUTTON_PIN, INPUT_PULLUP);
   pairingMode = waitForPairButton();
-  // pairingMode = (digitalRead(PAIR_BUTTON_PIN) == LOW);
-
+  
   prefs.begin("mouse", false);
   if (prefs.isKey("addr")) savedAddr = prefs.getString("addr", "").c_str();
-  // savedAddr = prefs.getString("addr", "").c_str();
 
   evQueue = xQueueCreate(32, sizeof(MouseEvent));
 
