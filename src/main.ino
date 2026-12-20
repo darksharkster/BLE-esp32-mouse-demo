@@ -65,8 +65,6 @@ void onScroll(int w)        { Serial.printf("scroll %d\n", w); }
 // ======================================================
 
 // ---------------- Scan callbacks ----------------
-static constexpr bool DEBUG_SCAN = true;   // add near the other config constants
-
 class ScanCB : public NimBLEScanCallbacks {
   void onResult(const NimBLEAdvertisedDevice* dev) override {
     if (foundTarget) return;
